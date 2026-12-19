@@ -55,3 +55,10 @@ Full technical guides:
 ## License
 
 MIT License (code) and CC0 (linked sample 3D models).
+
+
+## Pre-Flight Validation (Shopify, Google Shopping & Amazon)
+
+- **CLI validator (zero dependencies, MIT):** [founden-bot/ecommerce-3d-model-validator](https://github.com/founden-bot/ecommerce-3d-model-validator) checks GLB file size (15 MB Shopify auto-optimize line), `KHR_draco_mesh_compression` (breaks iPhone USDZ auto-conversion), Google Merchant Center 15 MB limits, and Amazon 200K triangle / 2K-4K square texture rules.
+- **Free browser checker & compressor (zero uploads):** [Almighty Store-Ready 3D Model Checker](https://almighty.you/ecommerce-3d-model-checker)
+- **Commercial licensing & 2026 cost guides:** [AI 3D Model Generator Commercial Licenses Compared (2026)](https://almighty.you/blog/ai-3d-model-generator-commercial-use-licenses-compared) | [How Much Does a 3D Model Cost?](https://almighty.you/blog/how-much-does-a-3d-model-cost-game-characters-product-models-cad)
