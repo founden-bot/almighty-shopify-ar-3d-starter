@@ -1,0 +1,28 @@
+{% comment %}
+  Shopify Online Store 2.0 Native 3D & AR Media Snippet ($0/month viewer fee)
+  Upload a binary .glb (< 15 MB, target < 4 MB) into Product -> Media in Shopify Admin.
+  Documentation & local compressor: https://almighty.you/shopify-3d-models?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter
+{% endcomment %}
+
+{% for media in product.media %}
+  {% if media.media_type == 'model' %}
+    <div class="almighty-shopify-3d-wrapper" style="border-radius: 16px; overflow: hidden;">
+      {{ media | model_viewer_tag:
+        image_size: '1024x',
+        reveal: 'interaction',
+        toggleable: true,
+        data-model-id: media.id
+      }}
+      <button
+        class="shopify-xr-button"
+        type="button"
+        data-shopify-xr
+        data-shopify-model3d-id="{{ media.id }}"
+        data-shopify-title="{{ product.title | escape }}"
+        data-shopify-xr-hidden
+      >
+        View in your space (AR)
+      </button>
+    </div>
+  {% endif %}
+{% endfor %}
