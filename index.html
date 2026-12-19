@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopify 3D & Apple AR Quick Look Demo - Almighty</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 32px 20px; background: #fff; color: #171717; }
+    main { max-width: 880px; margin: 0 auto; }
+    model-viewer { width: 100%; height: 480px; background: #f5f5f5; border-radius: 16px; border: 1px solid #e5e5e5; }
+    .tabs { display: flex; gap: 8px; margin: 16px 0; flex-wrap: wrap; }
+    button { border: 1px solid #d4d4d4; background: #fff; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; }
+    button.active { background: #171717; color: #fff; border-color: #171717; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Shopify Native 3D &amp; Apple AR Quick Look Starter</h1>
+    <p>Both samples below are CC0 and under 1.3 MB GLB (92%+ below Shopify's 15 MB cap) with 64-byte aligned Apple USDZ companions.</p>
+    <div class="tabs">
+      <button id="btn-vessel" class="active" type="button">Ceramic Vessel (1.24 MB GLB)</button>
+      <button id="btn-cactus" type="button">Potted Decor (749 KB GLB)</button>
+    </div>
+    <model-viewer
+      id="viewer"
+      src="https://almighty.you/models/teapot.glb"
+      ios-src="https://almighty.you/samples/commercial/ceramic-vessel.usdz"
+      poster="https://almighty.you/models/posters/ceremonial-vessel.jpg"
+      alt="Ceramic Vessel 3D product sample"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      camera-controls
+      auto-rotate
+      shadow-intensity="1"
+    ></model-viewer>
+  </main>
+  <script>
+    const viewer = document.getElementById("viewer");
+    const samples = {
+      vessel: {
+        src: "https://almighty.you/models/teapot.glb",
+        ios: "https://almighty.you/samples/commercial/ceramic-vessel.usdz",
+        poster: "https://almighty.you/models/posters/ceremonial-vessel.jpg",
+      },
+      cactus: {
+        src: "https://almighty.you/models/cactus.glb",
+        ios: "https://almighty.you/samples/commercial/potted-cactus.usdz",
+        poster: "https://almighty.you/models/posters/desert-bloom.jpg",
+      },
+    };
+    function select(key) {
+      viewer.setAttribute("src", samples[key].src);
+      viewer.setAttribute("ios-src", samples[key].ios);
+      viewer.setAttribute("poster", samples[key].poster);
+      document.getElementById("btn-vessel").classList.toggle("active", key === "vessel");
+      document.getElementById("btn-cactus").classList.toggle("active", key === "cactus");
+    }
+    document.getElementById("btn-vessel").onclick = () => select("vessel");
+    document.getElementById("btn-cactus").onclick = () => select("cactus");
+  </script>
+</body>
+</html>
