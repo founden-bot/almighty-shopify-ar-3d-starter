@@ -1,2 +1,57 @@
-# almighty-shopify-ar-3d-starter
-Runnable Shopify 3D &amp; Apple AR Quick Look (&lt;model-viewer>, OS 2.0 Liquid, GLB/USDZ 15 MB validator CLI) with free CC0 product samples and zero-upload browser compression.
+# Shopify 3D & Apple AR Quick Look Starter Kit (GLB + USDZ)
+
+Runnable MIT starter kit for adding interactive 3D and Augmented Reality (AR) product models to **Shopify** (native Dawn / Online Store 2.0, **$0/month viewer fee**) and headless storefronts (Hydrogen, Next.js, WooCommerce) using `<model-viewer>`, binary **GLB (< 15 MB, targeting < 4 MB mobile)**, and **64-byte aligned Apple AR Quick Look USDZ**.
+
+Live interactive samples, local 15 MB pre-flight checker, and 48-hour commercial SKU sprints:
+- **[Shopify 3D Models & AR Pipeline](https://almighty.you/shopify-3d-models?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter)**
+- **[CAD & STEP to Web GLB / USDZ Pipeline (zero-upload WebAssembly)](https://almighty.you/cad-to-web-3d?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter)**
+- **[Almighty for Studios, Agencies & E-Commerce Teams](https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter)**
+
+---
+
+## Included in This Repo
+
+1. **`index.html`** - Zero-build `<model-viewer>` page loading live CC0 product GLB + Apple USDZ samples with Android Scene Viewer and iOS AR Quick Look enabled.
+2. **`shopify-section-3d-model.liquid`** - Drop-in Shopify Online Store 2.0 Liquid snippet rendering native Shopify 3D media (`media.media_type == 'model'`) with **$0/month SaaS app fees**.
+3. **`scripts/check-shopify-glb.mjs`** - Zero-dependency Node CLI to audit a local folder of `.glb`, `.usdz`, `.step`, `.fbx`, or `.stl` files against Shopify's **15 MB hard cap** and **4 MB mobile-fast target**.
+
+---
+
+## Quickstart
+
+```bash
+# 1. Audit your local product 3D models folder against Shopify's 15 MB / 4 MB rules
+node scripts/check-shopify-glb.mjs ./models
+
+# 2. Preview the runnable <model-viewer> + iOS AR Quick Look demo locally
+npx serve .
+```
+
+---
+
+## Free CC0 Commercial Product Samples (Verified Specs)
+
+| Sample SKU | Web GLB (Shopify / Android) | Apple AR Quick Look USDZ | Triangles | Shopify 15 MB Cap |
+| :--- | :--- | :--- | :--- | :--- |
+| **Ceramic Vessel** | [teapot.glb](https://almighty.you/models/teapot.glb) (1.24 MB) | [ceramic-vessel.usdz](https://almighty.you/samples/commercial/ceramic-vessel.usdz) (2.98 MB) | 38,636 | Pass (92% under) |
+| **Potted Decor** | [cactus.glb](https://almighty.you/models/cactus.glb) (749 KB) | [potted-cactus.usdz](https://almighty.you/samples/commercial/potted-cactus.usdz) (1.65 MB) | 15,928 | Pass (95% under) |
+| **Hard-Surface Prop** | [knight.glb](https://almighty.you/models/knight.glb) (883 KB) | [sentinel-figure.usdz](https://almighty.you/samples/commercial/sentinel-figure.usdz) (1.72 MB) | 15,670 | Pass (94% under) |
+
+---
+
+## 2026 Shopify 3D & CAD-to-Web Cost Comparison
+
+| Path | Cost | Turnaround | Viewer Fee | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **Local Browser Tools (Zero Upload)** | Free daily tier / Unlimited pass from $3 | Instant | $0/mo | [GLB Compressor](https://almighty.you/glb-compressor?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter), [GLB to USDZ](https://almighty.you/glb-to-usdz?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter), [STEP to GLB](https://almighty.you/step-to-glb?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter) |
+| **Almighty Self-Serve Studio** | $5 (6 models) or $29-$249/mo rollover plans | Minutes | $0/mo (Shopify native) | [Studio Plans](https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter#studio-plans) |
+| **Almighty 48h SKU / CAD Sprints** | $29 / SKU, $299 / 10 SKUs, $499 / 20 SKUs | 48 hours | $0/mo (Shopify native) | [Order SKU Sprint](https://almighty.you/shopify-3d-models?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter#order) |
+| **Pay-Per-Call Agent 3D API (HTTP 402)** | $1.00 / textured GLB (no API key) | ~1-2 min | $0/mo | [API Docs](https://almighty.you/ai-3d-api?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter) |
+
+Full technical guides:
+- [Shopify 3D Models in 2026: GLB & USDZ Size Limits, Pricing, and Zero-App AR Workflow](https://almighty.you/blog/shopify-3d-models-glb-usdz-size-limits-pricing-and-workflow-guide?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter)
+- [STEP & CAD to Web GLB, Apple USDZ, and 3D Print Pipeline (IP-Safe Guide)](https://almighty.you/blog/step-cad-to-glb-usdz-web-configurator-and-3d-printing-pipeline-guide?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter)
+
+## License
+
+MIT License (code) and CC0 (linked sample 3D models).
