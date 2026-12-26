@@ -89,3 +89,9 @@ node bin/preflight.mjs ./interior-props/ --strict-archviz --json
 - **Commercial 3D Asset Packs & Free CC0 Samples:** https://almighty.you/3d-asset-packs?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter
 - **Studio Pro Subscriptions ($29/$99/$249/mo with credit rollover & Tax/VAT invoices):** https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter
 - **Blender 4.0-5.0 GLB & Mixamo Prep Toolkit + Rigged Pack:** [itch.io ($0+/$5 suggested)](https://almighty3d.itch.io/almighty-blender-40-50-glb-mixamo-prep-add-on-rigged-character-pack-mit-cc0) | [3DExport ($5 commercial license)](https://3dexport.com/3d-model-almighty-rigged-orc-cook-character-pbr-game-props-blender-glb-mixamo-prep-toolkit-707411)
+
+## Character Turnaround Sheets, 3D Chibis & Craft Pattern Makers (Preview First, $5)
+
+- [Character Turnaround Sheet (Front, Side, Back) + Rigged 3D](https://almighty.you/character-turnaround-sheet) ([日本語](https://almighty.you/ja/character-turnaround-sheet) | [한국어](https://almighty.you/ko/character-turnaround-sheet) | [繁體中文](https://almighty.you/zh-tw/character-turnaround-sheet))
+- [3D Chibi Maker](https://almighty.you/chibi-maker) (rigged GLB, FBX & VRM with eye blinks and lip-sync)
+- [Plush Sewing Pattern Maker](https://almighty.you/plush-pattern-maker) (open-source ARAP unfolder: [founden-bot/mesh-to-plush-pattern](https://github.com/founden-bot/mesh-to-plush-pattern))
