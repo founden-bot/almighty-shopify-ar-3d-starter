@@ -1,0 +1,13 @@
+id,name,category,format,pipeline,bytes,gzip_bytes,triangles,vertices,joints,animations,texture_bytes,extensions
+fox-game-glb,"Fox Adventurer (Rigged, 10 moves)",character,GLB,Draco + WebP GLB,1456892,1196834,58712,35071,65,10,196992,"EXT_texture_webp;KHR_draco_mesh_compression"
+fox-game-fbx,"Fox Adventurer (Mixamo Binary FBX)",character,FBX,Binary FBX 7.4 (embedded textures),9062044,7709960,58712,35071,65,10,,""
+fox-vrm,"Fox Adventurer (VRM Avatar)",character,VRM,VRM 0.x humanoid + blendshapes,12675192,7255078,58712,35071,65,0,,""
+singer-glb,"Stage Singer (Avatar GLB)",character,GLB,Draco + WebP GLB,1386932,1168952,60796,37767,65,5,151412,"EXT_texture_webp;KHR_draco_mesh_compression;KHR_materials_specular"
+orc-cook-glb,"Orc Cook (Uncompressed PNG GLB)",game,GLB,Standard GLB (uncompressed PNG PBR),4753980,4229447,8660,5697,78,5,3199457,""
+war-boar-glb,"War Boar (Quadruped PNG GLB)",game,GLB,Standard GLB (uncompressed PNG PBR),3389096,3096952,7316,10175,37,1,2772337,""
+knight-glb,"Carved Wood Chess Knight",game,GLB,WebP GLB (uncompressed geometry),904072,752647,15670,9149,0,0,421124,"EXT_texture_webp"
+cactus-glb,"Desert Bloom Prop",game,GLB,WebP GLB (web prop),767332,589735,15928,10421,0,0,240626,"EXT_texture_webp"
+elephant-glb,"Wanderer Elephant (Rigged)",game,GLB,WebP GLB (high-poly sculpt),2626116,2084208,49276,27818,96,1,505986,"EXT_texture_webp"
+orc-print-glb,"Orc Tabletop Miniature (Print Mesh)",print,GLB,Draco mesh-only GLB (no textures),1444424,1414833,260000,129985,0,0,0,"KHR_draco_mesh_compression"
+orc-32mm-3mf,"Orc Tabletop Miniature (32 mm 3MF)",print,3MF,Watertight slicer-ready 3MF (25 mm base),4966589,4960009,260000,129985,0,0,0,""
+dinosaur-glb,"Dinosaur Print Figure (Meshopt + Quantized)",print,GLB,Meshopt + KHR_mesh_quantization + WebP,1283684,1029586,148194,83703,0,0,80460,"EXT_meshopt_compression;EXT_texture_webp;KHR_mesh_quantization"
