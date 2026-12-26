@@ -62,3 +62,30 @@ MIT License (code) and CC0 (linked sample 3D models).
 - **CLI validator (zero dependencies, MIT):** [founden-bot/ecommerce-3d-model-validator](https://github.com/founden-bot/ecommerce-3d-model-validator) checks GLB file size (15 MB Shopify auto-optimize line), `KHR_draco_mesh_compression` (breaks iPhone USDZ auto-conversion), Google Merchant Center 15 MB limits, and Amazon 200K triangle / 2K-4K square texture rules.
 - **Free browser checker & compressor (zero uploads):** [Almighty Store-Ready 3D Model Checker](https://almighty.you/ecommerce-3d-model-checker)
 - **Commercial licensing & 2026 cost guides:** [AI 3D Model Generator Commercial Licenses Compared (2026)](https://almighty.you/blog/ai-3d-model-generator-commercial-use-licenses-compared) | [How Much Does a 3D Model Cost?](https://almighty.you/blog/how-much-does-a-3d-model-cost-game-characters-product-models-cad)
+
+
+## Q1 2027 Zero-Dependency GLB Preflight CLI (`v1.2.0`)
+
+Audit `.glb` exports locally in CI before shipping to **Shopify WebAR**, **Architectural Visualization WebGL / iPad AR**, or **Unity / Unreal / Godot / Roblox**:
+
+```bash
+node bin/preflight.mjs ./models/ --strict-shopify
+node bin/preflight.mjs ./interior-props/ --strict-archviz --json
+```
+
+### Verified CC0 Benchmark Results
+
+| Model | Web GLB Size | Triangles | Textures | Dimensions (m) | Shopify <4MB | ArchViz <5MB | Roblox <=20k |
+|-------|-------------|-----------|----------|----------------|--------------|--------------|--------------|
+| `teapot.glb` | 1.24 MB | 38,636 | 3 WebP | 1.00 x 0.93 x 0.76 | PASS | PASS | FAIL |
+| `cactus.glb` | 0.73 MB | 15,928 | 3 WebP | 0.70 x 1.00 x 0.68 | PASS | PASS | PASS |
+| `knight.glb` | 0.86 MB | 15,670 | 3 WebP | 0.53 x 1.00 x 0.54 | PASS | PASS | PASS |
+| `fox-game.glb` | 1.39 MB | 58,712 | 4 WebP | 0.85 x 1.60 x 0.39 | PASS | PASS | FAIL |
+| `mage-game.glb` | 1.41 MB | 59,308 | 4 WebP | 1.03 x 1.80 x 0.50 | PASS | PASS | FAIL |
+
+### Commercial 3D Pipelines & Asset Packs (Q1 2027)
+
+- **ArchViz (IFC, Rhino 3DM, STEP to Web GLB & Apple USDZ):** https://almighty.you/archviz-3d-models?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter
+- **Commercial 3D Asset Packs & Free CC0 Samples:** https://almighty.you/3d-asset-packs?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter
+- **Studio Pro Subscriptions ($29/$99/$249/mo with credit rollover & Tax/VAT invoices):** https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter
+- **Blender 4.0-5.0 GLB & Mixamo Prep Toolkit + Rigged Pack:** [itch.io ($0+/$5 suggested)](https://almighty3d.itch.io/almighty-blender-40-50-glb-mixamo-prep-add-on-rigged-character-pack-mit-cc0) | [3DExport ($5 commercial license)](https://3dexport.com/3d-model-almighty-rigged-orc-cook-character-pbr-game-props-blender-glb-mixamo-prep-toolkit-707411)
