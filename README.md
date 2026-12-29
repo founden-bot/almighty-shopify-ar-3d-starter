@@ -44,7 +44,7 @@ npx serve .
 | Path | Cost | Turnaround | Viewer Fee | Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Local Browser Tools (Zero Upload)** | Free daily tier / Unlimited pass from $3 | Instant | $0/mo | [GLB Compressor](https://almighty.you/glb-compressor?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter), [GLB to USDZ](https://almighty.you/glb-to-usdz?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter), [STEP to GLB](https://almighty.you/step-to-glb?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter) |
-| **Almighty Self-Serve Studio** | $5 (6 models) or $29-$249/mo rollover plans | Minutes | $0/mo (Shopify native) | [Studio Plans](https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter#studio-plans) |
+| **Almighty Self-Serve Studio** | $5 (3 models) or $29-$249/mo rollover plans | Minutes | $0/mo (Shopify native) | [Studio Plans](https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter#studio-plans) |
 | **Almighty 48h SKU / CAD Sprints** | $29 / SKU, $299 / 10 SKUs, $499 / 20 SKUs | 48 hours | $0/mo (Shopify native) | [Order SKU Sprint](https://almighty.you/shopify-3d-models?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter#order) |
 | **Pay-Per-Call Agent 3D API (HTTP 402)** | $1.00 / textured GLB (no API key) | ~1-2 min | $0/mo | [API Docs](https://almighty.you/ai-3d-api?utm_source=github&utm_medium=repo&utm_campaign=shopify_ar_starter) |
 
